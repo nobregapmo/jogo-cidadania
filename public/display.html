@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ecrã do anfitriao | Quiz Multiplayer</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body class="display-page">
+    <main class="display-shell">
+      <section class="display-stage">
+        <p class="eyebrow">Pergunta atual</p>
+        <h1 id="displayQuestion">Aguardando jogo...</h1>
+        <div class="display-footer">
+          <div>
+            <span>Pergunta</span>
+            <strong id="displayQuestionNumber">--</strong>
+          </div>
+          <div>
+            <span>Responderam</span>
+            <strong id="displayAnswered">--</strong>
+          </div>
+        </div>
+        <ol id="displayLeaderboard" class="display-leaderboard hidden"></ol>
+      </section>
+    </main>
+
+    <script src="/display.js"></script>
+  </body>
+</html>
